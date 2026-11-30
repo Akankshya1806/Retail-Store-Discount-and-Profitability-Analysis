@@ -126,8 +126,3 @@ The dashboard helps identify:
 
 This project demonstrates how Power BI can be used to transform raw retail data into meaningful business insights. By analyzing discounts, sales, and profitability, the project supports better pricing decisions and helps businesses focus on sustainable profit growth.
 
-## Author
-
-**Akankshya Acharya**
-
-Asp
